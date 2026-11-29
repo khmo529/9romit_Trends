@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 04:00",
+  "updated_at": "2026-11-29 09:43",
   "keywords": [
     {
       "rank": 1,
@@ -12,61 +12,53 @@
     {
       "rank": 2,
       "top": true,
-      "kw": "해뜨는 ‘동해’가 AI 거점으로... GS, ",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjd0NC15b2Rjb0otTmdRaC1TelM4b1RTUFI1UVFoY3JIa2g3dkFQdjRJTkFTZkxEZUlKNmYzbW5Vc1Y1SGVoLXVfS1dxbTAzQVBWUW9hWFBLcXUySnl2d3NOYVdCUGJyU2w3bG5LdUJKMEsyVkxfdnRSOE9QVHU3TA?oc=5"
+      "kw": "한국 제조업 ‘로봇 밀도’ 세계 1위…세계 평",
+      "delta": "▲ 1",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybTVRQ04wU3R3QzVYODJIa19Hc0M2UjdKQmRmRkZvQ2hmdlUzNThnNHlRbjY3NFZiUGR3LVhtTldvMGdtTU1OU1drMXFWTFJJMjlDbkZn?oc=5"
     },
     {
       "rank": 3,
       "top": true,
-      "kw": "한국 제조업 ‘로봇 밀도’ 세계 1위…세계 평",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybTVRQ04wU3R3QzVYODJIa19Hc0M2UjdKQmRmRkZvQ2hmdlUzNThnNHlRbjY3NFZiUGR3LVhtTldvMGdtTU1OU1drMXFWTFJJMjlDbkZn?oc=5"
+      "kw": "해뜨는 ‘동해’가 AI 거점으로... GS, ",
+      "delta": "▼ 1",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjd0NC15b2Rjb0otTmdRaC1TelM4b1RTUFI1UVFoY3JIa2g3dkFQdjRJTkFTZkxEZUlKNmYzbW5Vc1Y1SGVoLXVfS1dxbTAzQVBWUW9hWFBLcXUySnl2d3NOYVdCUGJyU2w3bG5LdUJKMEsyVkxfdnRSOE9QVHU3TA?oc=5"
     },
     {
       "rank": 4,
       "top": false,
-      "kw": "\"20주년 아이폰, 한정판 모델 나온다…세라믹",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16QkpRRVlfbjVVTmQtLU54bEk0aV8xbndTamRfT1RLbzZvVGxLWldvYnI5SzU3eWloakE5MHZnVkRpYnVfRElNM2VYejB2MUJRejlNb3ZR?oc=5"
-    },
-    {
-      "rank": 5,
-      "top": false,
       "kw": "화웨이 “美제재 덕에 기술 자립”… 中 ‘AI",
-      "delta": "▲ 3",
+      "delta": "▲ 1",
       "type": "up",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeFB1a3dEWmtSVlg5azBzcWVVeGxhNHlDdURSSnBZenVTcm9iYkpEUEUxeFBucGEwZHowSXF2VFlpRGs2S3FqOURzQnlYcEN2YmJSMnRfS2stekNNUVJwT3AxNGxyMC1naEVDYnFKaXFaRHRnMmMxQUIyekRzbEc0RmlTOA?oc=5"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "top": false,
       "kw": "“키보드는 치는데 화면은 그대로”…AI 감독관",
-      "delta": "-",
-      "type": "same",
+      "delta": "▲ 1",
+      "type": "up",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QVThyanJfb0VSTndSM2NqYnhxQ2J1bGxDeFlId0t5djJGeUdBeFBPNnBPbEF3N1Q2a29NdEVMbVFqUlVVWUFyUzFyOVB4ZFZHZk5HbFZsYXFQellsTndLQXF5LU5BdVVpa1BJdEdTRG9ybHlsT2fSAWZBVV95cUxOWnhFbXJGcWFDcE00V1YtWFZKclhyLTBvT3FjX2NQU29pY18yVGQ0V25Mc2FhM0otSG8tX0l5X1I5SUwzSldqUDRjdzVDdXJqeDQ0SS1qUWxzYTV1bGV4WlE3ZnZyc2c?oc=5"
+    },
+    {
+      "rank": 6,
+      "top": false,
+      "kw": "삼성전자, 로봇 다리·손·두뇌 원천 기술 확보",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcUlfSklHNWh1SUxBQVZSY01HNU85cFdlUmg5NkJQR3FVX0c4RkM1V0V4dVVqUXNHd3lPSzNnUmh6blRzdWNtN2RkZnBmaUhrUEJ0R2p4S0xLLUdCblBDbDdrZHEyU05UdVpfbHk4ZDVaalRnN2VCZmNXU0s5TVVxd1RB0gGWAUFVX3lxTE1HNEZkbG5NcHRLeU50azlUTTVqY2RxdGVlUUdKQlBOREJMVVNwajZ1NjFTZzFnQlEwUmw2WWdNaWhxalJXSmZqV3ByTktvaVhTMHlkVHdMNEpwSVJBek9jd3d2ODFMdHVTRTF1Y0RwNE9hQWNJTGxxY3REUHFXTXhrNklzcHlhVUU2a1l2dHVDdlZwR044QQ?oc=5"
     },
     {
       "rank": 7,
       "top": false,
-      "kw": "앤트로픽 몸값, 오픈AI 추월한 이유는… 코딩",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlNwZEFJRmdrcXQ5M010cjFPcVozdWNEOXNfenU3MmhKajhFT3B1ZmZHcVMwb0t1b0ZFa1RERV8wRzBhVmZQT2hiVFd1VVlpUTdPWjI1THBxN1ZOZGpmZjJaaF9FNl9GRDNMQVdjVFJ4WXN4NTNHdkVrUmZ6Ykk0VEVR0gGWAUFVX3lxTE03ZzZEZVFDY1FZUnlIMDdVc0h1R3FuX0FCcW13SUdJNTFWd19KV0U0ZlkxbHdJN01wRVpkNXJqMEM3bXNKME1aYTNBSTIzajdlN292d1hFSTlEU3JMS1RqbjVUVjhSbEF6UUV1alFOYXJIXzJpVVhVNDQ3Qzc1bWxqTVR4eFVZa3o3NmZYV2g1aF9lQm5Gdw?oc=5"
-    },
-    {
-      "rank": 8,
-      "top": false,
       "kw": "비트코인 100만 달러 강세론자…AI, 0까지",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "▲ 1",
+      "type": "up",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02d2dyR3JWT3Zsal9CVnExY1NVekp6b3NBaGRIQzB0bTVhUVlyVENJWFNWdlVlNnl3bkI0VUxzZmQ1ZTdNdW01RjJWRWx6ejFZVDN5SFNEcnhUOGFOaU1YRS1QLUVQcnBXaVpRaXJRVWlyTURnMUx4Nw?oc=5"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "top": false,
       "kw": "로봇주 무더기 상한가에 코스닥 8% 급등…적정",
       "delta": "▲ 1",
@@ -74,12 +66,20 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pR2YwUXE1eVZuajByU0FBSHRBNXo2dEpFN1ZRdTVKUmFiRDVQVDBxYUNVQ1Nvd1VaQlhoVHZxXzBlMURBb2ZpTUJhZVBhRTloYjI2dWpzbjBCX0hDdUh3MFF1MnV0WWxjT1ZnNHRsMzQ?oc=5"
     },
     {
+      "rank": 9,
+      "top": false,
+      "kw": "AI 수학능력 발전에 암호체계 ‘비상’…유럽 ",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyWjl6TktXZnptTTRYZHVXTGtLTTFZUHpwYjR1STJNZTIxUWc2NnhDTEx0bHlKaXRzWGhXOXU3RHRtUlBvanhNS1Q5djdndzJlaUhYMEFCemVkV3JUdTBjRWkyN2VsOFdlVC1qYXRodw?oc=5"
+    },
+    {
       "rank": 10,
       "top": false,
-      "kw": "'GPT-6.2 아스트라', 218년 된 스케",
-      "delta": "▼ 1",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHRDFzZzRlSmV0eFBmNWxPUTBQczg0R3RYbjZSZTNQQWhUR2Y1WE05SDExNnhCWEpCX0F4VGlpeWlCYUJqQThHY1lUTjZqQkpnZW91UnFPb3BRRzg4U0Mta2loVWR3YjVOLXc?oc=5"
+      "kw": "1000도 화염에서 10분 버틴 中 로봇개…“",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sOWtyNE1maE5MSzhrSUc2TzBEbXhxTFhzT01jX1FPeUFkdktWTmVNTk41UTNneHJBaC1QajZWX2tVeDBtUzluVnNKTHNhU3kyUlRfYWhRblRhd3doVzVGWXFjeUxyNnBETEhpTUhqZFFMNUnSAWZBVV95cUxNRmNXUTZ6cmdqZUFYVzNxWEdlMmlOVDhPWmhDR25UNEgtMnFReThXRXQyR0N1RERLYjZTQ2JQcVBOMXRYX3REdExtZkVaMldhRnE1cmwxV3dTVU5QMVBUcTVyYWpGRVE?oc=5"
     }
   ]
 }
