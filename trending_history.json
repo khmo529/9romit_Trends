@@ -1,77 +1,85 @@
 {
-  "updated_at": "2026-11-30 08:13",
+  "updated_at": "2026-11-30 13:21",
   "keywords": [
     {
       "rank": 1,
       "top": true,
-      "kw": "“대다수에 공부의 종말 올 겁니다”…AI 과학",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5"
+      "kw": "테슬라",
+      "delta": "▲ 1",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xVFFUVXF1NjZ6ZUlPakYwSTJwb3hLU2sxZFNIdVYwTDBtUjFsV3FENEp6UHlDRWttOEVZU1B0eXNWTTAwYm9aWjl3amx2Sl9oNTNiaUFocjVXTk9G?oc=5"
     },
     {
       "rank": 2,
       "top": true,
-      "kw": "테슬라",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xVFFUVXF1NjZ6ZUlPakYwSTJwb3hLU2sxZFNIdVYwTDBtUjFsV3FENEp6UHlDRWttOEVZU1B0eXNWTTAwYm9aWjl3amx2Sl9oNTNiaUFocjVXTk9G?oc=5"
+      "kw": "“대다수에 공부의 종말 올 겁니다”…AI 과학",
+      "delta": "▼ 1",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5"
     },
     {
       "rank": 3,
       "top": true,
-      "kw": "한국 제조업 ‘로봇 밀도’ 세계 1위…세계 평",
+      "kw": "갤럭시S27 울트라 영상 또 유출…디자인 확 ",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybTVRQ04wU3R3QzVYODJIa19Hc0M2UjdKQmRmRkZvQ2hmdlUzNThnNHlRbjY3NFZiUGR3LVhtTldvMGdtTU1OU1drMXFWTFJJMjlDbkZn?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkZUJuRTNGbGx0anpPNU5ORzJMVk1BVnc1X0g5WEl6WXNIR1puT0NmbmUxRG40NTh6dC1oeFotOGpLTjk0VzRsa3pfNW1HS3NGNDN4TVd3?oc=5"
     },
     {
       "rank": 4,
       "top": false,
-      "kw": "“키보드는 치는데 화면은 그대로”…AI 감독관",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QVThyanJfb0VSTndSM2NqYnhxQ2J1bGxDeFlId0t5djJGeUdBeFBPNnBPbEF3N1Q2a29NdEVMbVFqUlVVWUFyUzFyOVB4ZFZHZk5HbFZsYXFQellsTndLQXF5LU5BdVVpa1BJdEdTRG9ybHlsT2fSAWZBVV95cUxOWnhFbXJGcWFDcE00V1YtWFZKclhyLTBvT3FjX2NQU29pY18yVGQ0V25Mc2FhM0otSG8tX0l5X1I5SUwzSldqUDRjdzVDdXJqeDQ0SS1qUWxzYTV1bGV4WlE3ZnZyc2c?oc=5"
+      "kw": "①반도체가 뚫은 수출길…로봇·배터리·바이오가 ",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiZF9wTVU3UHNmUGdxUEkya0d3ZjN0Q1I2eFVWTXVVRlBfWnZlNTNsa1BtRXhlTzZ0Wk9ySHc5X05BdmFVZ2VOc1FXc1Z0NHFPQkpzOFpkbUk3NHlXSjlWNA?oc=5"
     },
     {
       "rank": 5,
       "top": false,
-      "kw": "해뜨는 ‘동해’가 AI 거점으로... GS, ",
-      "delta": "▼ 2",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjd0NC15b2Rjb0otTmdRaC1TelM4b1RTUFI1UVFoY3JIa2g3dkFQdjRJTkFTZkxEZUlKNmYzbW5Vc1Y1SGVoLXVfS1dxbTAzQVBWUW9hWFBLcXUySnl2d3NOYVdCUGJyU2w3bG5LdUJKMEsyVkxfdnRSOE9QVHU3TA?oc=5"
+      "kw": "北 해킹, AI 업고 진화⋯“서울대 의대 갈 ",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84VGd6MG9VUW9lcXNHSVhpY2RnbU9SUlh0YVV0bWUyN2pxOXV1alotY1V5ekw3QXF1cGdmekJsUlhDZmhXN09GQ1dWVnY2TWlCdkJnbXJjbEo?oc=5"
     },
     {
       "rank": 6,
       "top": false,
-      "kw": "AI 수학능력 발전에 암호체계 ‘비상’…유럽 ",
-      "delta": "▼ 1",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyWjl6TktXZnptTTRYZHVXTGtLTTFZUHpwYjR1STJNZTIxUWc2NnhDTEx0bHlKaXRzWGhXOXU3RHRtUlBvanhNS1Q5djdndzJlaUhYMEFCemVkV3JUdTBjRWkyN2VsOFdlVC1qYXRodw?oc=5"
+      "kw": "한국 원자력의 대가가 만든 초소형 원자로, A",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWQ2VWtxMHlhaVh5OTVFQVlhRDRVeHVkdEMxYVhKTVVXVXlsZ3d3MXVzdGdoSXdLcnB2MEVhV25ZVkw3eTNwUThaZE5QOEdYaWRfb2VQQjU2S2JGVm1xNnNmMDFSUGNHaXc3RXE2Xzd5Z0lnUWQzLXZsNUFjMW1UQ2JOVDZTNGpiSnFJ?oc=5"
     },
     {
       "rank": 7,
       "top": false,
-      "kw": "오픈AI, GPT-6로 새 양자중력 이론 제안",
+      "kw": "패션 매장에 나타난 로봇 바리스타…일상에 스며",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkZ05oRFdlcnFkSWxDeENmaGpiRWRCUkttX0UwNUY4ci11b3RuT3JYTmRHbDF3N3hKc29Wamt6NDVHOUpjWnRyamJYeXVaTndJRDhlVDZB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0JzazE3VURJSVJrXy1teEhpbWVRaVF1NmhlcjZBSGJOLXZLaGlvdUczZTBYSGZxeV9qbWRwWTRWbXZFalBycGdXNmEyYy1qNGk5M3p0VDFfaTFaS3cyT1VrdWJ5Q212UzZQVmpaSHI2eTVRelpUeTQ0dE1fa0VuNTJtVQ?oc=5"
     },
     {
       "rank": 8,
       "top": false,
-      "kw": "템빨: 오버기어드, 3일 만에 구글플레이 매출",
-      "delta": "▲ 1",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13NE44RHAyZ0R1YnFWTHI1SklqX0IwOEJxLURGRGlYSTYxRGhycFFCVEN4U1RKUjVjaGFtVW5IaDhjblRYY3paWTgtRDhXcDlzSFhtMGxuTUpQWHJWemc?oc=5"
+      "kw": "일주일 새 30% 뛰었는데 연말 랠리 이제 시",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tS0JrRHE4RXl5Rjc5cW9KeE5lUXVGNnhJZV9iX1h3WC1zX0VVLWNSbncwbEdNNXFBdjFrWF9XQ3hRSFRkMzRUeTk0cmQxamNtM25rU3NlZTFjZw?oc=5"
     },
     {
       "rank": 9,
       "top": false,
-      "kw": "韓 연구진, 뇌에 항암제 전달하는 나노 로봇 ",
-      "delta": "▼ 1",
+      "kw": "삼성전자, CTO 직속 헬스AI그룹 신설…로봇",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kanpKVklWQklNOU1TS1F5Q3pWMVJKUGxabThqcG1neDVnazBUaXZJVjNmb2Z5WmVwdUNESldEeEdoeTdOQzBjc3ZqMVBWZjBibFY4UC1QNVREZw?oc=5"
+    },
+    {
+      "rank": 10,
+      "top": false,
+      "kw": "템빨: 오버기어드, 3일 만에 구글플레이 매출",
+      "delta": "▼ 2",
       "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzVURF9vSHlRa245SVBtcUVEWWRJcXhMeUZEek43bVkzQXpCbllmLVlfY0tuamxLMmZTTUpZMlF6Y0t5dWtSTlU1bUxRQkJpNDhNSlhUblJpQ2xhdXJZcUROczAtUUc4MnN6V05DVDZEbk1vX1pyQ2dmb2R5WE5xdGxfTQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13NE44RHAyZ0R1YnFWTHI1SklqX0IwOEJxLURGRGlYSTYxRGhycFFCVEN4U1RKUjVjaGFtVW5IaDhjblRYY3paWTgtRDhXcDlzSFhtMGxuTUpQWHJWemc?oc=5"
     }
   ]
 }
