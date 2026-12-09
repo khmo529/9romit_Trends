@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-09 13:24",
+  "updated_at": "2026-12-10 03:08",
   "keywords": [
     {
       "rank": 1,
       "top": true,
       "kw": "HBM",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeXFLeFRNZ2hZODNGTF9OQnR2WWoxdzVTN1loRlI0WHVQN3FaZW1mT3pMZnltSnFsb25qa01wSzEtR3B3VTJXQThmT3lXVVg3UXJBNHNCLU5qWUhSUUNiSkNjeXEtbGtYOExyRl9sWkpCdWQxc0tYbHFVWVJPM1JXX2VR0gGWAUFVX3lxTE9FbUZnV00tbFluUXdseXdWNzdsVnlEMXcwb2x5TENTQUNvQkhBWEFKeUVRTHo2NFptRkNnNm4tc21ScUZROWtfZ0lvVXB5WjdwX0xwdm0ySWRmZ0JXSlFMTEEyYU1EWVZrRHFVRk1Xb2hoUk5XV18wNjJWVFVTVHJTeHZBbEszU2xSc3o0a2pvYXU0dndNUQ?oc=5"
     },
     {
       "rank": 2,
       "top": true,
-      "kw": "테슬라",
-      "delta": "▼ 1",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iczVVcmVTZ0FJRzFnM1ppTFFQakE0X0dfaTNZTHR3cDdhMFE2RFNVN1RWR1ZSLVFwUl9pR2JqT2NXVDZXWEpZcXppQV96a2J3WEJHZXJjMzlmY1NxeENiN2xLdTdNTHFncWYyb2F3dm4?oc=5"
+      "kw": "삼성전자, 美 모덱서스 19조원 빅딜…AI 공",
+      "delta": "▲ 1",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1N0a2lSNmRERzd6clh3bjhZMGRZQS1qXzNhaWFlaWFqQmZKM0t0c1VYb2pEM2Z0bjlxY2tnczJ3YnJrdU45ejJDMjY4cDdwRkxUeTQxS3ZXN3N6Z2xpYTFZTGNZWGUzNG9YQmxodWtMSjJtdWFkY3NiZEFUSGhLcw?oc=5"
     },
     {
       "rank": 3,
       "top": true,
-      "kw": "삼성전자, 美 모덱서스 19조원 빅딜…AI 공",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1N0a2lSNmRERzd6clh3bjhZMGRZQS1qXzNhaWFlaWFqQmZKM0t0c1VYb2pEM2Z0bjlxY2tnczJ3YnJrdU45ejJDMjY4cDdwRkxUeTQxS3ZXN3N6Z2xpYTFZTGNZWGUzNG9YQmxodWtMSjJtdWFkY3NiZEFUSGhLcw?oc=5"
+      "kw": "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가",
+      "delta": "▲ 2",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5"
     },
     {
       "rank": 4,
       "top": false,
       "kw": "“그만 좀 훔쳐가라” AI 도둑질에…복사하면 ",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KMmJCckYyc3dxVEpkYURHSUd0bVJEOFZURWlNWnlGNFpGbWs1ZDJ6WjE2N2JxNGpRS3BkdW5USksyVXExSUhjWXdyc0l3MWhYcVE?oc=5"
     },
     {
       "rank": 5,
       "top": false,
-      "kw": "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가",
+      "kw": "“반도체 다음은 이 직업이?”…‘AI 데이터센",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FNTItcUJMdGtKSnhTR0M3NXpzTjFpWVdla29PdmJpOGY2VDM2TWUxa1dEMzF2SVhBaWxBZVVTSENXcmJIajl3RGFkN3M2LWlOZXc?oc=5"
     },
     {
       "rank": 6,
       "top": false,
-      "kw": "\"1년내 암호체계 싹 바꿔야\"… AI 해독에 ",
+      "kw": "비트코인 키 21초 만에 해킹…구글 새 양자 ",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQWUlIenNmVE9KVUY1RnhOVnZPU0hRbmJWS0dLNW14UVpPYU5YYm1CbUZ2VkFMVlI4ZnREaG5uZ2JTM1lTaWk1NXlLenJTUEVBc3c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16ZXZQTlNmcHhaUFdUY2JORDVrZ3BRUnJWQ0F4OHdaOUNudGp5MjZvanM5M0FuaF9BRXBUUjE5amRuR0hZQlVLSF9zZVczd1c1WTdweDgzRG1uTkRuZ1NqQnIwMkFPUXl1amFVWGJ2SUNPMWxWeXZybGFINA?oc=5"
     },
     {
       "rank": 7,
       "top": false,
-      "kw": "비트코인 붕괴 위기⋯ 앤트로픽, 자사 AI 암",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tckpFQjhXX2d5WmhyTHpDOGI2SVdxTnhBa2ZsRVk4REppRURrNDBadkVVWnB1ckFudHpaNTFVT2FJME1Rb1IxR19GSGdrRVRpMzB3aGdZalo?oc=5"
+      "kw": "구글, '나노 바나나 3' …이미지 생성 넘어",
+      "delta": "▲ 2",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zODljYzZ1UWw3Y1l5U3duejhzRjFveVV4WkQ3NjZhZkV5NUN2M3dvbndZeG5nSzdUNF9YTXlxVi1TV2taQWpZZ0Jfd1ZlbFVidEt6VjZtbXV5c2pBTmIzb0pleEZOV0tfUGc?oc=5"
     },
     {
       "rank": 8,
       "top": false,
-      "kw": "피클이 불붙인 AI 에이전트 …토종·외산 5개",
-      "delta": "▼ 3",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wZzlWbnRiZThCOFpuNENXM2k0Qk5abHNUbmg5cURPMFVqeWVGRWNUUi1VZmhWa1Uwa3g0cDdBVGhyT0owMHUyNVRLZUFyUTNNX3hWMEl2RG5JdlnSAWBBVV95cUxPUjFQOGZGVnZfanl3QU1BXzk1SzRxdk9zMU1jdzVhVUhYeDVpSzcybzMyUk1OZEprNGxYb1Vkdm5rc1Q3N2ZwMGRuLTVBSk82OTNBY1ROOVFMcllwOFBPQno?oc=5"
+      "kw": "AI 활용한 해킹 급증?…은행계좌 지키는 5가",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXNvdTFjZlg1RElTVDkzaElYVXB1TXUxSFh6enVkTUZLZjAyNWtiZGN1cDZPNkpvZWlJSy1MN3ZWSUQzSFByYkRDSjFKMkV6NE04U1diTmhZdmxmQ0wxdXI3QktZRHdaeUxGNS1ORkg0WmdHd0tmaXBWYUY5bDctU00wSWN2djFFRHRr?oc=5"
     },
     {
       "rank": 9,
       "top": false,
-      "kw": "구글, '나노 바나나 3' …이미지 생성 넘어",
+      "kw": "AI해킹 대란에 '사이버차르' 조기가동",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zODljYzZ1UWw3Y1l5U3duejhzRjFveVV4WkQ3NjZhZkV5NUN2M3dvbndZeG5nSzdUNF9YTXlxVi1TV2taQWpZZ0Jfd1ZlbFVidEt6VjZtbXV5c2pBTmIzb0pleEZOV0tfUGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56Z281ZE83eUlodGJYNnlkM3VqNy1jMUZEN0pTWlc3Z3kzWWZHN3A5djJucXAzdjNaU2dSN1JVOGV0WWszTGNGRjh5UktnUQ?oc=5"
     },
     {
       "rank": 10,
       "top": false,
       "kw": "네이버, ‘AI슬롭’ 거르는 시스템 개발...",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSWFuUjNjZEtoeXo4M1dnMnZjTkpLZjdkQnNxMzZONEltZzRVZk5jLWNrb0gyVHo1eHJmRERpZ0VSQWZHdTRQcDI0RXlfV2h6R3luQnNrZHBMM3pmUlkwLVJkUlVNVXNINHRiOU1GNER6SjBYalBLOHNqSVhaU2Z1a0VHOA?oc=5"
     }
   ]
