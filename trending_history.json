@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 20:44",
+  "updated_at": "2026-12-19 02:03",
   "keywords": [
     {
       "rank": 1,
@@ -13,72 +13,72 @@
       "rank": 2,
       "top": true,
       "kw": "고정밀지도 공짜로 받는 구글, 요금은 95배 ",
-      "delta": "▲ 3",
-      "type": "up",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOUWFVQ19yRFh4ZEVYZ1ZEbTB5U3lVcEdFWFpJUHRoc3JGbmotZkd0VzFnWnY1MEcwTm9PX1ZTZVZMR1gtWVBtSG5jUjBUdw?oc=5"
     },
     {
       "rank": 3,
       "top": true,
       "kw": "무례한 AI, 버르장머리 고치는 법",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmhfSER2NWZ4QmVUM0VqWllSQmdzdnRqSWVzMnNtajVRSmNBbWQ3UzAxWUhzUzBaX1NTRUstdTIzSERrX3VfVW10Nnd1dTRPWENxT2ZEc0Q5SXlSWXpsaFVsRVphVnNGWldmS3FLZXpnRDdLWXBoZ2lmd2Y0SDBVWFRLeTNlWjVEdHkw?oc=5"
     },
     {
       "rank": 4,
       "top": false,
       "kw": "로봇이 철판 나르고 용광로 점검… 울산 ‘피지",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90OTVUUlVvTzREcDF6XzJjT293Zk9SQVl0VVpReXdNU2xyVEJuOFhRMXROY05mUEhpWWtuVUVoVXdld0YwbW5rRE5vaXZxZUFrMjdHNFAxRTU?oc=5"
     },
     {
       "rank": 5,
       "top": false,
-      "kw": "파쇄하고 가려도… AI는 당신의 비밀을 읽는다",
-      "delta": "▲ 4",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNXZ6LVBYa2dCQjZUb3E0MU9xbEFjUmZzLWxTNkRGQjdDX0tqUjM1SU83MVo0MmtjXzliSTNmaVBRSzBJYlZKMmJSS3N4b3dvR21nY3p4VzJFVUQ5Z3duU2pnc0VhWDdPLXd3WFFQYzZQWmFSZTgyc2xDYlVqVm41cTZpcw?oc=5"
-    },
-    {
-      "rank": 6,
-      "top": false,
-      "kw": "자는 동안 멈춘 호흡⋯갤럭시 워치, 중증 환자",
+      "kw": "자는 동안 멈춘 호흡⋯갤럭시 워치가 알아챘다",
       "delta": "NEW",
       "type": "new",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IMy1QRndXNkNYaUFOTkJhUzRsUW1wWVVPdzRJRzlvOUxhOUtQQkwtWGhSUWF6ZHd3MWFBdjdJc21mRHJQYlhRNEtBWEpCZENzQUI3cmFfSC0?oc=5"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "top": false,
       "kw": "Opensky - OpenAI Skydive의",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "▲ 1",
+      "type": "up",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QWHYzYlh3clFUOXVqcFlZSGM0eHVBX3gzbkp1S01vcGVCNV9JQlV2R0FQNlV1MGpHSDlVQUoxUEJhNDEySFJQTHJBQQ?oc=5"
+    },
+    {
+      "rank": 7,
+      "top": false,
+      "kw": "테슬라",
+      "delta": "▲ 2",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5razZRc2ExOXczZnlNbnpRSnNMWjRSbUNzTEpxWHFVYlpNV3VyS1ZiTmRsVlpjYV9heXhBcG5TSHFHcFFvYW04Ympoc3NmeVd3aktCSFNyQWF1UdIBX0FVX3lxTE5MM0hkZE9QYUdPSTM1RTZ4ZkFacXI3Rk1DUVllQXlMYS1UY0FCSjRiUG9EVkRYRXFkSEhuMDZCVjdQM1Jrdi1pREltRlNaOHUzQy1PZnFTekUwLVJQdFdN?oc=5"
     },
     {
       "rank": 8,
       "top": false,
-      "kw": "네이버 '버드'에 그림 부탁하면… 오픈AI가 ",
+      "kw": "AI안경 몰래 촬영·녹음 막는다지만…",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iUl9wdVU5NW9DTlg5NzhGdS16OWhOWHdNWkpUdzRFZ3hfYUl0TnExdG5DY1BLTC1HaVk1SS1EZEZSbW1FWTVad3EyV1hvdmtpOHZEV2d6c3ZEM1JiMEh0RkhFdllRY3PSAWxBVV95cUxOdnlsc3NQOXhObUVFa0tWX1V3V3R6cUtwTi1FSGUxWUNvRG5RRjhwT3VVZG1ZMXZYS2JtNlk3eFFFOGlTeUhSdEJCV29ZZlBPdlZydkJjZ21VLUhocTZfT1p6bER0YmJySmI3ZXA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uS19YSlFGYVBnSVBNekVlMll5NzBKdU5ybFZlWllKTGxnX2E2aF9PMDhuY2xpaXpHbkxSLXdpQU5BMzBHTU9HWW42QXd3QQ?oc=5"
     },
     {
       "rank": 9,
       "top": false,
-      "kw": "테슬라",
+      "kw": "'AI 특수' 삼성전기 내년 영업익 2.3배 ",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5razZRc2ExOXczZnlNbnpRSnNMWjRSbUNzTEpxWHFVYlpNV3VyS1ZiTmRsVlpjYV9heXhBcG5TSHFHcFFvYW04Ympoc3NmeVd3aktCSFNyQWF1UdIBX0FVX3lxTE5MM0hkZE9QYUdPSTM1RTZ4ZkFacXI3Rk1DUVllQXlMYS1UY0FCSjRiUG9EVkRYRXFkSEhuMDZCVjdQM1Jrdi1pREltRlNaOHUzQy1PZnFTekUwLVJQdFdN?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLUlEwQkdUanhPVjhJV0VOYXloYlkyVTlvckkxTlFOZ1dhQW43elBaUHEzRHlJaDdIY2c1OWFlNXc5N0VXdFBpRE5Fc29XQlhpQ2VzQ0hGS2tucDZacmZF?oc=5"
     },
     {
       "rank": 10,
       "top": false,
       "kw": "오픈AI, 내년 한국서 사이버 보안 인재 10",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVB4UVl4LWJIS3ZtazRQWEtoMHp1YzctUjc4cGlnd2xmZWY3WFlxNzcyRGdoVzlWTU5MdTlRdmlGRVJzSDF0N0Y1VlRENVktZUlucVV6MjNsWmMyeHRjM1pOcTBmR3hWYnNPREhvTEIwS0UzaGdjek5fZDJCRHBOdHBOUQ?oc=5"
     }
   ]
