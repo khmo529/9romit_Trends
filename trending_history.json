@@ -1,32 +1,48 @@
 {
-  "updated_at": "2026-12-18 09:11",
+  "updated_at": "2026-12-18 14:41",
   "keywords": [
     {
       "rank": 1,
       "top": true,
-      "kw": "매달 AI 구독료 내느니 집에 AI 서버…엔비",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORERRNDhENk93eTNPQ2JjM1dqN3ZSVEk3cUFMNnFjRHlfVkhmTmwwUFM5VTIyYW53U2VGM1NwN1A5ZDB3RGNxSGpIOFJULWR5VmJaOTVDaldfeE96TVBxRG56M2VoWHhZSl9TcXRHMVVNZDdIOERMZDVVUmhhOHN5Uw?oc=5"
+      "kw": "‘아차, 떨어뜨렸네’ 부품 옮기던 현대차 로봇",
+      "delta": "▲ 1",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcURXMEZHWmhUQ2J0ODFTWjdKTE1OX0FENXVSWGF2VFVxSV9hVHRnVmwyaElMbldHZTlkUjQ0R0s2MnF2X20teFU4bmZXb1d1S2pSbHZCLXNZZEtVNG5XMVFKSXBZNkpuLXdmTjZ1YmdjODhIYnfSAWZBVV95cUxON29ET1lzWHFxTm9uWXZmTWZ3Vk01YjRubmVyWmN3R2ZDRko1d1VPRDloa3d5a0FpSWdIdXkwbTg3c0NBZ2laSlg3UUoxd1c0aU4zaXN5SkVFNkEzNmhEdWpidXh2MUE?oc=5"
     },
     {
       "rank": 2,
       "top": true,
-      "kw": "‘아차, 떨어뜨렸네’ 부품 옮기던 현대차 로봇",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcURXMEZHWmhUQ2J0ODFTWjdKTE1OX0FENXVSWGF2VFVxSV9hVHRnVmwyaElMbldHZTlkUjQ0R0s2MnF2X20teFU4bmZXb1d1S2pSbHZCLXNZZEtVNG5XMVFKSXBZNkpuLXdmTjZ1YmdjODhIYnfSAWZBVV95cUxON29ET1lzWHFxTm9uWXZmTWZ3Vk01YjRubmVyWmN3R2ZDRko1d1VPRDloa3d5a0FpSWdIdXkwbTg3c0NBZ2laSlg3UUoxd1c0aU4zaXN5SkVFNkEzNmhEdWpidXh2MUE?oc=5"
+      "kw": "매달 AI 구독료 내느니 집에 AI 서버…엔비",
+      "delta": "▼ 1",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORERRNDhENk93eTNPQ2JjM1dqN3ZSVEk3cUFMNnFjRHlfVkhmTmwwUFM5VTIyYW53U2VGM1NwN1A5ZDB3RGNxSGpIOFJULWR5VmJaOTVDaldfeE96TVBxRG56M2VoWHhZSl9TcXRHMVVNZDdIOERMZDVVUmhhOHN5Uw?oc=5"
     },
     {
       "rank": 3,
       "top": true,
-      "kw": "로봇 ‘인수 호재’ 가족·지인에 슬쩍…24억 ",
+      "kw": "채용 한파에도 AI 개발자 몸값 상승… 美선 ",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNHSi0tUk9zV0UxaVU1M3NFU3A3VXJRMXQ0cmNPSkM4ODVrTTlXV3Qwei15NmpCdmJ4Rk9fb29iSl9NdjZIaUs5MWVyY0sxaFUtWFZlVXRhM2J0UXRCcWZMYmxTLWx0T1lOTkpkaWhfRGtzNl8yNU1UTU9tTWpnUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHJmUkdnMngxYUZjQ3lYM01LMEhPUVhzcTNzVEg5dW83aGx4MWJ2ckpONzJpOFI4TGJUQmtzMXdsMnYxd29Udy1PX0pjc1dDQy1LTU1ndzdIT29MRjl5aHpHUVZLNFJyZzNFbVlpcXMxSVVtLWVuRXlZWDFXQ2lSTkJ30gGWAUFVX3lxTE9KZS0yWkhNdWtGcTN6UGV1UWM5VE5vSnlRd08xM1M4U2NhdXh3dDhIZmJGX1dVZEpVWUdZM2JSdk9oM0ctbXYxT21oTXRVTjRPMTZSbGtwNVg3RDNmZUJrNG5EbGVSbnNPaEg4aWtGNWF3UzFISWRXVEJxYWk2blJYVGhXUXFNTVp2TVBYSjFSblhTd3kwdw?oc=5"
     },
     {
       "rank": 4,
+      "top": false,
+      "kw": "로봇 ‘인수 호재’ 가족·지인에 슬쩍…24억 ",
+      "delta": "▼ 1",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNHSi0tUk9zV0UxaVU1M3NFU3A3VXJRMXQ0cmNPSkM4ODVrTTlXV3Qwei15NmpCdmJ4Rk9fb29iSl9NdjZIaUs5MWVyY0sxaFUtWFZlVXRhM2J0UXRCcWZMYmxTLWx0T1lOTkpkaWhfRGtzNl8yNU1UTU9tTWpnUQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "top": false,
+      "kw": "고정밀지도 공짜로 받는 구글, 요금은 95배 ",
+      "delta": "▲ 2",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOUWFVQ19yRFh4ZEVYZ1ZEbTB5U3lVcEdFWFpJUHRoc3JGbmotZkd0VzFnWnY1MEcwTm9PX1ZTZVZMR1gtWVBtSG5jUjBUdw?oc=5"
+    },
+    {
+      "rank": 6,
       "top": false,
       "kw": "카카오 AI 에이전트 '하츠' 29일 출격…피",
       "delta": "▼ 2",
@@ -34,52 +50,36 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMVlJsZjlSd1F3RlpCay1ldzFYMTVERXlyUklpYjNlU2lQaVNIeWVGTWhIOEVCSVprWDJJeGlOaEVNdV9HSnRqSW9lYXJfZw?oc=5"
     },
     {
-      "rank": 5,
-      "top": false,
-      "kw": "‘과학 군인’ 키운다… KAIST, 사관생도 ",
-      "delta": "▼ 2",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2wwLXBKQ3ZnV2Jtc3otQ0E5Z0tTeWp1dDNkLTBwQlNncTZneGI3dVFFU0ZONW1rdG93MVZ6ZGlVbHZadjJMd3g4bzdwVlM0bU41emt4aVpsbk1fWkttdmJ6RFVXSzdYSFl3Q05wZURVbkhTQ2cwaWQ1ZlpsdFdKWjZ4OA?oc=5"
-    },
-    {
-      "rank": 6,
-      "top": false,
-      "kw": "파쇄하고 가려도… AI는 당신의 비밀을 읽는다",
-      "delta": "▼ 1",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNXZ6LVBYa2dCQjZUb3E0MU9xbEFjUmZzLWxTNkRGQjdDX0tqUjM1SU83MVo0MmtjXzliSTNmaVBRSzBJYlZKMmJSS3N4b3dvR21nY3p4VzJFVUQ5Z3duU2pnc0VhWDdPLXd3WFFQYzZQWmFSZTgyc2xDYlVqVm41cTZpcw?oc=5"
-    },
-    {
       "rank": 7,
       "top": false,
-      "kw": "고정밀지도 공짜로 받는 구글, 요금은 95배 ",
-      "delta": "▼ 1",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOUWFVQ19yRFh4ZEVYZ1ZEbTB5U3lVcEdFWFpJUHRoc3JGbmotZkd0VzFnWnY1MEcwTm9PX1ZTZVZMR1gtWVBtSG5jUjBUdw?oc=5"
+      "kw": "또 삼성전자…피클·뮤즈 돌풍에 AI 수혜주 '",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56bG8xTTEwMVk1aENQa1NMdV90dzlKZWw3MmIwYU1qWlRHZ0RVTWNDZEdYRkhCcER1dlVBWWxLa3BoQlY1YUJSRlNsdDdveDI3Z0V4SFctcGhoZw?oc=5"
     },
     {
       "rank": 8,
       "top": false,
-      "kw": "네이버 '버드'에 그림 부탁하면… 오픈AI가 ",
-      "delta": "▼ 1",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iUl9wdVU5NW9DTlg5NzhGdS16OWhOWHdNWkpUdzRFZ3hfYUl0TnExdG5DY1BLTC1HaVk1SS1EZEZSbW1FWTVad3EyV1hvdmtpOHZEV2d6c3ZEM1JiMEh0RkhFdllRY3PSAWxBVV95cUxOdnlsc3NQOXhObUVFa0tWX1V3V3R6cUtwTi1FSGUxWUNvRG5RRjhwT3VVZG1ZMXZYS2JtNlk3eFFFOGlTeUhSdEJCV29ZZlBPdlZydkJjZ21VLUhocTZfT1p6bER0YmJySmI3ZXA?oc=5"
+      "kw": "엔키화이트햇, 美 보안 공룡 팔로알토와 AI ",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ka2RVSFVpdFhPMjB1eWVFRXM0ZFRheHNEYTFiTTFoSFlBR0s2cTJGNjAwazVSMVczRFpsWjVmaEJzaTVQZ3B5b09pbzFtd0NSS3BkTWtVSjB2MnQ1V3JoMVU1M2d3TEFaeUdLUHIwM0J4MzVJ?oc=5"
     },
     {
       "rank": 9,
       "top": false,
-      "kw": "무례한 AI, 버르장머리 고치는 법",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmhfSER2NWZ4QmVUM0VqWllSQmdzdnRqSWVzMnNtajVRSmNBbWQ3UzAxWUhzUzBaX1NTRUstdTIzSERrX3VfVW10Nnd1dTRPWENxT2ZEc0Q5SXlSWXpsaFVsRVphVnNGWldmS3FLZXpnRDdLWXBoZ2lmd2Y0SDBVWFRLeTNlWjVEdHkw?oc=5"
+      "kw": "파쇄하고 가려도… AI는 당신의 비밀을 읽는다",
+      "delta": "▼ 3",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNXZ6LVBYa2dCQjZUb3E0MU9xbEFjUmZzLWxTNkRGQjdDX0tqUjM1SU83MVo0MmtjXzliSTNmaVBRSzBJYlZKMmJSS3N4b3dvR21nY3p4VzJFVUQ5Z3duU2pnc0VhWDdPLXd3WFFQYzZQWmFSZTgyc2xDYlVqVm41cTZpcw?oc=5"
     },
     {
       "rank": 10,
       "top": false,
-      "kw": "Opensky - OpenAI Skydive의",
-      "delta": "▼ 2",
+      "kw": "‘과학 군인’ 키운다… KAIST, 사관생도 ",
+      "delta": "▼ 5",
       "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QWHYzYlh3clFUOXVqcFlZSGM0eHVBX3gzbkp1S01vcGVCNV9JQlV2R0FQNlV1MGpHSDlVQUoxUEJhNDEySFJQTHJBQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2wwLXBKQ3ZnV2Jtc3otQ0E5Z0tTeWp1dDNkLTBwQlNncTZneGI3dVFFU0ZONW1rdG93MVZ6ZGlVbHZadjJMd3g4bzdwVlM0bU41emt4aVpsbk1fWkttdmJ6RFVXSzdYSFl3Q05wZURVbkhTQ2cwaWQ1ZlpsdFdKWjZ4OA?oc=5"
     }
   ]
 }
