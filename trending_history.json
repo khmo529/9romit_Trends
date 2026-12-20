@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 07:26",
+  "updated_at": "2026-12-20 10:15",
   "keywords": [
     {
       "rank": 1,
@@ -13,73 +13,73 @@
       "rank": 2,
       "top": true,
       "kw": "침해는 했는데 배상은 2달러…애플 특허소송 반",
-      "delta": "▲ 1",
-      "type": "up",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDJHejlJcHFDazJtNDQ0VGdPdXZLbVhISzdfSjR2MXRNUjFnT1RNMHZoNHE4RWxERXA5Tm15NlBhd0JsYlYtVVpzcHJiU09HcEtJVDVUdmxiVXowcnJoVGNqRzA5bGJqZWRLeUtLdzhxN2FuNUczSm9OWEFlTjRuaw?oc=5"
     },
     {
       "rank": 3,
       "top": true,
       "kw": "매달 AI 구독료 내느니 집에 AI 서버…엔비",
-      "delta": "▼ 1",
-      "type": "down",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORERRNDhENk93eTNPQ2JjM1dqN3ZSVEk3cUFMNnFjRHlfVkhmTmwwUFM5VTIyYW53U2VGM1NwN1A5ZDB3RGNxSGpIOFJULWR5VmJaOTVDaldfeE96TVBxRG56M2VoWHhZSl9TcXRHMVVNZDdIOERMZDVVUmhhOHN5Uw?oc=5"
     },
     {
       "rank": 4,
       "top": false,
-      "kw": "현대차그룹, 새만금 AI 데이터센터· 태양광 ",
-      "delta": "▲ 1",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYm93VEh0aWFrd1dSdFg5R2lRTnQxNXJjR0xWSGgySzgzR0prdlhoOGlDZVFuWW5IZXk0bmpnOG5ESUZ0N1VCMnhxQ2JmT1lxX1pKZmQ1M1RxOFFJdWJfLXVwSl9uYTBiRmpuaXhuUzgyYl9SdExOZnUxYmt5aHRxMQ?oc=5"
+      "kw": "로봇이 철판 나르고 용광로 점검… 울산 ‘피지",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90OTVUUlVvTzREcDF6XzJjT293Zk9SQVl0VVpReXdNU2xyVEJuOFhRMXROY05mUEhpWWtuVUVoVXdld0YwbW5rRE5vaXZxZUFrMjdHNFAxRTU?oc=5"
     },
     {
       "rank": 5,
       "top": false,
-      "kw": "피클 대표 \"AI에이전트 활용 격차, 1년 내",
-      "delta": "▲ 1",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMy1JRTUzUDVFRGhycDJGUUx3Tml2Und5RFJqcjFfM3MyV2NUUGlqc29yTUZCY09CSDNCUS1nZjgza3A1dGhXckl3cWZtcEl6U3pkVDl4djUtZnpGV19lWThhSFJGRmcwR1ZBM0tHMUpmbnBvWDEyOXJ2Nmd5MWpCaw?oc=5"
+      "kw": "현대차그룹, 새만금 AI 데이터센터· 태양광 ",
+      "delta": "▼ 1",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYm93VEh0aWFrd1dSdFg5R2lRTnQxNXJjR0xWSGgySzgzR0prdlhoOGlDZVFuWW5IZXk0bmpnOG5ESUZ0N1VCMnhxQ2JmT1lxX1pKZmQ1M1RxOFFJdWJfLXVwSl9uYTBiRmpuaXhuUzgyYl9SdExOZnUxYmt5aHRxMQ?oc=5"
     },
     {
       "rank": 6,
       "top": false,
-      "kw": "'AI 특수' 삼성전기 내년 영업익 2.3배 ",
-      "delta": "▲ 1",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLUlEwQkdUanhPVjhJV0VOYXloYlkyVTlvckkxTlFOZ1dhQW43elBaUHEzRHlJaDdIY2c1OWFlNXc5N0VXdFBpRE5Fc29XQlhpQ2VzQ0hGS2tucDZacmZF?oc=5"
+      "kw": "“내가 기어가서라도 꼭 구해 줄게요”…좁은 동",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13NWtaUm5tYTQ3d2c3U216WXF1ZnRjT0VzWTdXN0NLaXRIMXgtaU5Xd3ZYZ0NDRGxhUGs0UlVlRGFyNlJhTUlLLVVBZDJxNWtWTTNCVzJuMncwZ9IBX0FVX3lxTE92NnJaekZFa3ZNbERyUmRWZVZJeXh1dDZRWjhFUUQycENjVlFoLVc1Z2NQMFppckxEcmg3MUt5WFc4WWpfODZIV0RKMGd4azlLeDJGSEZHLVBCTlpLTHBV?oc=5"
     },
     {
       "rank": 7,
       "top": false,
-      "kw": "파쇄기 문서 맞추고, 엄지 움직임으로 비번 뚫",
-      "delta": "▲ 2",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YZ29QRGRSdHRlRjhweGt2RjJTOWlodFJYOTlmN3JaVWRMZ3FyNlFMR3BIU2U4TXEzS2pkTzc0bThZbkQyYTZsQ0RfbjhXdw?oc=5"
+      "kw": "피클 대표 \"AI에이전트 활용 격차, 1년 내",
+      "delta": "▼ 2",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMy1JRTUzUDVFRGhycDJGUUx3Tml2Und5RFJqcjFfM3MyV2NUUGlqc29yTUZCY09CSDNCUS1nZjgza3A1dGhXckl3cWZtcEl6U3pkVDl4djUtZnpGV19lWThhSFJGRmcwR1ZBM0tHMUpmbnBvWDEyOXJ2Nmd5MWpCaw?oc=5"
     },
     {
       "rank": 8,
       "top": false,
-      "kw": "정부·산업계, 에이전틱 AI 키운다…내년 10",
-      "delta": "▲ 2",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNGcteTFKT2VxSjBiSC1xem0xeVRjZm9EMjVpbGN1WjVKZVpnWkQwMnpiX0JHUmVMYXNJSFU4RGkyNjR4NG5BRGtseTlLcE5QQTNVam1R?oc=5"
+      "kw": "'AI 특수' 삼성전기 내년 영업익 2.3배 ",
+      "delta": "▼ 2",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLUlEwQkdUanhPVjhJV0VOYXloYlkyVTlvckkxTlFOZ1dhQW43elBaUHEzRHlJaDdIY2c1OWFlNXc5N0VXdFBpRE5Fc29XQlhpQ2VzQ0hGS2tucDZacmZF?oc=5"
     },
     {
       "rank": 9,
       "top": false,
-      "kw": "AI 검색의 ‘새로운’ SEO 기법 7가지, ",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUZm02VExQX3FfRzlBZjlINHpOaDRLSGt4Rmw4ekRZUU9wRkR1M1pjWmpvUy05U0NqSjlHWUxRZWpXSU1VeTZfTXN2Zw?oc=5"
+      "kw": "파쇄기 문서 맞추고, 엄지 움직임으로 비번 뚫",
+      "delta": "▼ 2",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YZ29QRGRSdHRlRjhweGt2RjJTOWlodFJYOTlmN3JaVWRMZ3FyNlFMR3BIU2U4TXEzS2pkTzc0bThZbkQyYTZsQ0RfbjhXdw?oc=5"
     },
     {
       "rank": 10,
       "top": false,
-      "kw": "테슬라",
+      "kw": "정부·산업계, 에이전틱 AI 키운다…내년 10",
       "delta": "▼ 2",
       "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EWFNlRE83WElqOE5PMWlha0ljVVVoTzF0V2FYajJ2YVBxdFJzdzc1ekJxUkRyOTBQLVQ4eF9PNVJOakFZRVE1WDQxQzFFd29jV1FBb3BTQ3lldzd1MVRDRDh3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNGcteTFKT2VxSjBiSC1xem0xeVRjZm9EMjVpbGN1WjVKZVpnWkQwMnpiX0JHUmVMYXNJSFU4RGkyNjR4NG5BRGtseTlLcE5QQTNVam1R?oc=5"
     }
   ]
 }
