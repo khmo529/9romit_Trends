@@ -1,16 +1,24 @@
 {
-  "updated_at": "2026-12-20 21:56",
+  "updated_at": "2026-12-21 02:34",
   "keywords": [
     {
       "rank": 1,
       "top": true,
       "kw": "침해는 했는데 배상은 2달러…애플 특허소송 반",
-      "delta": "▲ 1",
-      "type": "up",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDJHejlJcHFDazJtNDQ0VGdPdXZLbVhISzdfSjR2MXRNUjFnT1RNMHZoNHE4RWxERXA5Tm15NlBhd0JsYlYtVVpzcHJiU09HcEtJVDVUdmxiVXowcnJoVGNqRzA5bGJqZWRLeUtLdzhxN2FuNUczSm9OWEFlTjRuaw?oc=5"
     },
     {
       "rank": 2,
+      "top": true,
+      "kw": "파쇄 문서 20분 만에 복원, 손동작 보고 휴",
+      "delta": "▲ 1",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nU0J6THIyQVcwZWNLTWxzMXZIVld4VUN5M2dzcDgtYUdzTVJoUnRoNnJqbnNrOW1TaXNKektWVVJoTl8xTjNOUVg5TTNGSVYtTEt6Q2JJMU1FQdIBX0FVX3lxTE1OS21sOExsM2pzdmxGYWVuQjIxVTVIdml3YmR0RDlaaFpuaTRPRVMxXzF1bEQzdXlzWUg3eU55VVpweGhJQW04cXdFTnlvRm1RY1JQQS11aDYyX0tHUVhv?oc=5"
+    },
+    {
+      "rank": 3,
       "top": true,
       "kw": "“베젤도, 금속 테두리도 안보인다” 애플, ‘",
       "delta": "▼ 1",
@@ -18,27 +26,19 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHRZSDBxT0ZtdnZucXN6MFlMNDllNnYyOU15cmFnY3ptdHBaZVgyVzBUVDB1ZjNvX0w2OHBMeHUxd2RUcmN5QU91Ql85NTk2WDBJTThiM1dTYjBIMkpaRWNMc3NfX2RvRUlIYnV6cEdvUEZlSmZ3dVN3TkdYZndyTjZ30gGWAUFVX3lxTE82bUVhZld6cFJTNGdYZTdLX182bFI2dHd5Z3NQY0RXX3BvQkZ4blcyMXNRUWVHM0cyRXNoREdVSzRZZ0VLdkdZSDVJcVFSSEYxcWFZc2p3aTVwZUpRQ2NqaXF4NUxvbzFERlVMeXpoN1NYdkJRaGh2blhvUFp6b3RQbmZfamFuYVVLVVBYRXI1c3RPSlRYdw?oc=5"
     },
     {
-      "rank": 3,
-      "top": true,
-      "kw": "파쇄 문서 20분 만에 복원, 손동작 보고 휴",
-      "delta": "▲ 4",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nU0J6THIyQVcwZWNLTWxzMXZIVld4VUN5M2dzcDgtYUdzTVJoUnRoNnJqbnNrOW1TaXNKektWVVJoTl8xTjNOUVg5TTNGSVYtTEt6Q2JJMU1FQdIBX0FVX3lxTE1OS21sOExsM2pzdmxGYWVuQjIxVTVIdml3YmR0RDlaaFpuaTRPRVMxXzF1bEQzdXlzWUg3eU55VVpweGhJQW04cXdFTnlvRm1RY1JQQS11aDYyX0tHUVhv?oc=5"
-    },
-    {
       "rank": 4,
       "top": false,
-      "kw": "현대차그룹, 새만금 AI 데이터센터· 태양광 ",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYm93VEh0aWFrd1dSdFg5R2lRTnQxNXJjR0xWSGgySzgzR0prdlhoOGlDZVFuWW5IZXk0bmpnOG5ESUZ0N1VCMnhxQ2JmT1lxX1pKZmQ1M1RxOFFJdWJfLXVwSl9uYTBiRmpuaXhuUzgyYl9SdExOZnUxYmt5aHRxMQ?oc=5"
+      "kw": "챗GPT·제미나이 나란히…삼성 원UI 등장한 ",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0duc1NWSEhRbk1mdXdtV3lGVmRIbWxXUGdYRWZENUxXTkdqN2FpWjJsajBfQWxvcHFTTjc0VnBWTEhSMFJMdjQwSzdFRjBuWFZsNUZVQnFhRERXMXh1dk1rMktuVWJrVjhaNXpiX0xPcldPb0JnREtjWHk5STV1NA?oc=5"
     },
     {
       "rank": 5,
       "top": false,
       "kw": "피클 대표 \"AI에이전트 활용 격차, 1년 내",
-      "delta": "▲ 3",
-      "type": "up",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMy1JRTUzUDVFRGhycDJGUUx3Tml2Und5RFJqcjFfM3MyV2NUUGlqc29yTUZCY09CSDNCUS1nZjgza3A1dGhXckl3cWZtcEl6U3pkVDl4djUtZnpGV19lWThhSFJGRmcwR1ZBM0tHMUpmbnBvWDEyOXJ2Nmd5MWpCaw?oc=5"
     },
     {
@@ -53,33 +53,33 @@
       "rank": 7,
       "top": false,
       "kw": "앤트로픽, 클로드 활용한 타사 AI 개발 제동",
-      "delta": "▼ 2",
-      "type": "down",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzQkcyYmFSVlNhd2NxSndpVTR2djYzNnp6WHFIamMxR3Jjb1RLTnNfTHVlWlRDQmlTZlpFYWZzUEVpcnNZRnNjNThnRUM2cDlIUlZYQTZjdmxvQTNyZHFubg?oc=5"
     },
     {
       "rank": 8,
       "top": false,
-      "kw": "로봇이 철판 나르고 용광로 점검… 울산 ‘피지",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90OTVUUlVvTzREcDF6XzJjT293Zk9SQVl0VVpReXdNU2xyVEJuOFhRMXROY05mUEhpWWtuVUVoVXdld0YwbW5rRE5vaXZxZUFrMjdHNFAxRTU?oc=5"
+      "kw": "“핵심정보 종이로 뽑아두라”⋯ AI 해킹 91",
+      "delta": "▲ 2",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51eGlYUmNCamNKVjdGb0pyMmNYWmZ1WWhrTWtla1c2WEtPMDdqb3FXbjdwWmNSRkR0LUtLdmYwUXVpOWc1UFZCdkdrd2lnTnpGWmd2UU9ORUo?oc=5"
     },
     {
       "rank": 9,
       "top": false,
-      "kw": "AI 검색의 ‘새로운’ SEO 기법 7가지, ",
+      "kw": "AI 해킹 시대…세계는 지금 ‘인터넷 없이 사",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUZm02VExQX3FfRzlBZjlINHpOaDRLSGt4Rmw4ekRZUU9wRkR1M1pjWmpvUy05U0NqSjlHWUxRZWpXSU1VeTZfTXN2Zw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTWdSdHFpbWN0Vl9Ha0xmWWFQYUZidC1uSE10UG1vYm5PMnVKMUJ1MW9IVlpoRXp0ZEtYbTRoY3ZhTGxVMGtveV9XUXY0blBlUGt0UFVQcHJVNTV2aTQzclhSaTVvUVlaakI1Q29FaXVVTVhPMi1DUF81ZjA5TGdELURYMA?oc=5"
     },
     {
       "rank": 10,
       "top": false,
-      "kw": "“핵심정보 종이로 뽑아두라”⋯ AI 해킹 91",
+      "kw": "베일 벗는 '갤럭시S27' 스펙",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51eGlYUmNCamNKVjdGb0pyMmNYWmZ1WWhrTWtla1c2WEtPMDdqb3FXbjdwWmNSRkR0LUtLdmYwUXVpOWc1UFZCdkdrd2lnTnpGWmd2UU9ORUo?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04QVdsTHlEeC13Q3FGWTBxeHFxbktHRVE1YjRneElRWXhGZHpiNDBteV9vQ20yUk9OS0sybEdYRy1TUDh2YVBiMzNxZUxjM3Jyc1VCWUVB?oc=5"
     }
   ]
 }
