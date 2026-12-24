@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 01:40",
+  "updated_at": "2026-12-25 06:43",
   "keywords": [
     {
       "rank": 1,
@@ -44,18 +44,18 @@
     {
       "rank": 6,
       "top": false,
-      "kw": "“78만원 찍고 31만원까지 밀렸다”…현대차,",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pbnhZOUMwYkVDMjlMZnVpeW1TVGhzdWFNekRQUl83RG8xczdYbkE0V0lxNERSRWRMWG43LUJCaTRRcDFrTVR5b2owX052ZnI3YkE?oc=5"
+      "kw": "챗GPT 화면을 구글 문서처럼… ‘AI용 북커",
+      "delta": "▲ 1",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb1h1ZGtqT2FxRkp5UXo0TWVPMUVWR1RKMXJraWVsYmhHTWNOWi1EWmpIblJVdzJEaEdpaUVvWGlMcnBpandBRFd2MGczNnVEOE9SU045U3h4UjhoWXpTY2RYTEl6SnpsT0E0bGxUQXVFZHcwczlTalp0OEQwdExtMEZ5bw?oc=5"
     },
     {
       "rank": 7,
       "top": false,
-      "kw": "챗GPT 화면을 구글 문서처럼… ‘AI용 북커",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb1h1ZGtqT2FxRkp5UXo0TWVPMUVWR1RKMXJraWVsYmhHTWNOWi1EWmpIblJVdzJEaEdpaUVvWGlMcnBpandBRFd2MGczNnVEOE9SU045U3h4UjhoWXpTY2RYTEl6SnpsT0E0bGxUQXVFZHcwczlTalp0OEQwdExtMEZ5bw?oc=5"
+      "kw": "“78만원 찍고 31만원까지 밀렸다”…현대차,",
+      "delta": "▼ 1",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pbnhZOUMwYkVDMjlMZnVpeW1TVGhzdWFNekRQUl83RG8xczdYbkE0V0lxNERSRWRMWG43LUJCaTRRcDFrTVR5b2owX052ZnI3YkE?oc=5"
     },
     {
       "rank": 8,
@@ -69,16 +69,16 @@
       "rank": 9,
       "top": false,
       "kw": "“코딩 1도 몰랐는데” 58시간 만에 MMOR",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NGltTGxqblloOXdrT3RkcjJ4SUkwVC1ueGppdTg0RTA1bk5CWjBwaUdBZDFiQ0RpRzVHQzZJazRiSW82ZHNHSmhWQTVWVldESEZtdVdtMmY3eUNPYm00eEk1WEpfWE5BbVE?oc=5"
     },
     {
       "rank": 10,
       "top": false,
       "kw": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격",
-      "delta": "▼ 1",
-      "type": "down",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RQlRlbzVCZnFrRkI5WWQzaGhVSi1kd0thNEJOeFlqV2M2VkdTNEZsd1gycmdXU19zN1lBamsxZEEtdmFKV05fLVVKUGx4dFFjN1l3TzdEcjY4cmN4VmVLOXFGekx5dw?oc=5"
     }
   ]
