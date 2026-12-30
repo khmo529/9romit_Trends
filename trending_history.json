@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-12-30 19:59",
+  "updated_at": "2026-12-31 08:06",
   "keywords": [
     {
       "rank": 1,
       "top": true,
       "kw": "테슬라",
-      "delta": "▲ 5",
-      "type": "up",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uTVUzNEhqUzdicGlpZmZhMkNCakZhZjVuV1VtTE5XNW5PclpxU0VHUmkySWxJTnYtaUIyTkRVUlVKYl9tYVkzdlhVTUNpTExaNUlOZXV1Vi1MZw?oc=5"
     },
     {
       "rank": 2,
       "top": true,
-      "kw": "진짜 ‘AI 둠스데이’ 오나... 올트먼 이어",
-      "delta": "▼ 1",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNmF1TnloZVFOVVcyUkNXYXRVTjZDLVh2Z3BfVm5EVC05SlA0cFRNT1BzY3FTUEYzbU9mMGJpZW5nTDdFWlIzcjhENzVndUkxYkpuellMNHR4N3Uxd1kwWEtDb00yaDBKTmhfd2NfWUpBdFFvN1QwRV9xeXZFWFpLOWszWQ?oc=5"
+      "kw": "수조 들인 구글 AI ‘설계도’... 해커가 ",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1ZzMm1rbkNpTWE2V0lGaUdvUmI4VDhoM2taZFBabmt6YXluWVowUWlOZzBwUE84QjJ3NVBROFF1SGstQnNKUGVzTGVxNDRyUjlZa1RDWDVDTzBzYnNSZFZDNlRpLUVFbk1BZnhLclgtTnF0WjNLR21VcW9LdjVzMGNnTQ?oc=5"
     },
     {
       "rank": 3,
       "top": true,
-      "kw": "구글도 해킹 당해... 최첨단 AI ‘제미나이",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY3hfNEtybGFLYklYLTBINl9QMDlwaGloRGRoQklCbTVhdFc2UVJPWXlFQnpfMDRSVkh1MFc4ZFRudlBxbGNLcDNDaXdEcS1zcmdzcVE5VDQzblpYSTdDNHpOM1pxNHNZaWlnaW5menphb080V0xrRDJrd2FHbUdiN1doTQ?oc=5"
-    },
-    {
-      "rank": 4,
-      "top": false,
       "kw": "AI 개발 속도 늦춘다더니… 오픈AI·앤트로픽",
-      "delta": "▲ 3",
+      "delta": "▲ 1",
       "type": "up",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcV9SbV8wSjF0QzF1Yjl0MmFuMmFGVlhDNkxOQkd4RG9ZRkRYRmJBcDBTRVV6cXRubzkyYVNuMkNmZjZlQ3FuOWdWWmc4YXRJVjFWWks0a0hNbzJsR2F3ZndmcUloX1ZTbUROSE9SNVRXU1VTUE1zV1p1ZWRJb19kZi1R0gGWAUFVX3lxTE91MWN3TXRpQkhTcnNmajVPdTRBMkhlY3NrZjhIX1BrVGk1OXd5aUpFOExfaDJiaU5UT2l4NE5NWTdlOWRGd3ZJRUo0T1pXVWdaSTM4ZVRyNkNYbnRFajZjSWt6TDlQY3gxVFZTelZLRHFPYXg5RWhGUjJhVlQwS05pamZyUGoxQ0hhZ3l1b0dneEJhcU1NUQ?oc=5"
     },
     {
-      "rank": 5,
-      "top": false,
-      "kw": "DeepSeek",
-      "delta": "▲ 3",
-      "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15TEZfWXVCaHQwd1huMElFS0JNU083a0dtVnQyUE1yTUlRZHFlamkzdjhlVm53V1FiSVZNSUNoVDVpYW9palNlMWFtRQ?oc=5"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "top": false,
       "kw": "\"로봇주차 시대 지하 5층 주차장 필요할까\" ",
-      "delta": "▲ 3",
+      "delta": "▲ 2",
       "type": "up",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ocHFFNVh5TW1qOF9Ya2RHMTVGRDB0aHAzcWhydFY2elg2V0F0b0Y0azJjbzRyNmh2aDJGTGE1eGFPWmQtU3hGb295MG9MWUdjelhyZFQ2TVM?oc=5"
     },
     {
+      "rank": 5,
+      "top": false,
+      "kw": "저커버그가 영입한 ‘29살 천재’ 메타 AI ",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWUN2UEdUX2tXSFJHZjlfZE94TnBKR3dLVktRTEJpZ2dxNHhMZDVtQnpzcVpzRW5UNGRlWWdpc21SMm9UY0s2cjRJWFlNMzhNamlDSXZNOU5VekVkYXdJNjliUGphaVNRWG91a21Pd1JWbF9TdmMwNHNkQTRDNXpqb09B?oc=5"
+    },
+    {
+      "rank": 6,
+      "top": false,
+      "kw": "로봇 관절 만드는 車 부품사, 휴머노이드 얼굴",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVThBTGwzVmROZWNudmtwTjZfSzFfZkVmQXZDOEtEMTVjdXR3WkhoMjdtWllCcEZPRmk3VTVUNnZxRkVQR1ZHUURVcmQtbEpwczNLbnR1Q0xNaVA0dHY3X2dRRjU3c0ZzX0drV3lJZGFQbWx5dGN5ZWVvQS1FdHNfdWtR0gGWAUFVX3lxTE5nOTJDTlctcnFqTXdCTVdjaGZOTDJ6bW5YUnl4amRfam4zajZGZ1FFRTJVRkxaRm8yYmJJbEFSZ1JIVGlqZnc1ekJEeFJLSTNZTFRLWU5JSDFPQ2VWTS1BamszSGZWMWtDNVoxZkZzUXQxbGVINW5qbG1lcUJNVFlhS3FGc2xUcmJSVGxmRlFZX0libTI1Zw?oc=5"
+    },
+    {
       "rank": 7,
       "top": false,
-      "kw": "CES 2027 관전 포인트는…“로봇 손·관절",
+      "kw": "앤스로픽에 밀린 오픈AI, 올트먼 CEO 교체",
       "delta": "▲ 3",
       "type": "up",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTFfUk9hc1dobm5hb3NBbG1aeUpDNjdJVWRXX00zUnJucnY0SXBWdEwxRzdya0NCUUJabmhTT1hRX0JiN0t5VmFueDNkUk1LQVo4X012c0IxMmpFM0c2WG9CTFZteVc3cno1N0oxcUY1N0Z6ckl4NW5yYkpnU3dpOA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdExndDlCTEtuSFo5Wi1mMkVmUDJJWHd3QUlVS1pJQ05rWnIyVkVOdlkzTy1Ic2VQTVQxclZudHlWakRpN1IwUVJuQWh2OGRIQUdkX25JQVNlaE1LeTdYaDcwUjM2OUdmTFNKY0laN3lUYzQ2cjVCZTUxLWR2ODhBcWxNVQ?oc=5"
     },
     {
       "rank": 8,
       "top": false,
-      "kw": "메타 AI 수장 \"인간은 저능‥빅테크는 인류 ",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DN2NGbVhhZGhBV2h0MGt2MFg5NmYwUE9xZjlKTjdFbm1GVklyWU04b3licVpqQ3F5eGF0MW43UFZMU2ZrVkJGeDVfdmNvRURVRDdEdzk5eE9TOFYwMzlOaTA1SDZyRjhONFIwS0x2YXBVUzJnanfSAXZBVV95cUxOcmpCTFZUejdfbHE3TExUV1Z0WEY0dzU1TGNoSUNnQ2JycmtEd3YxdFBKRWV6N1dFc1JMVW0tS3dVaTFGajRtd3p0TFlPUUNpVXFYSTRUNEFlbEpuUG1TREplOFdqTVRRVWVUTzBxT25XM3NSVnRB?oc=5"
+      "kw": "CES 2027 관전 포인트는…“로봇 손·관절",
+      "delta": "▼ 1",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTFfUk9hc1dobm5hb3NBbG1aeUpDNjdJVWRXX00zUnJucnY0SXBWdEwxRzdya0NCUUJabmhTT1hRX0JiN0t5VmFueDNkUk1LQVo4X012c0IxMmpFM0c2WG9CTFZteVc3cno1N0oxcUY1N0Z6ckl4NW5yYkpnU3dpOA?oc=5"
     },
     {
       "rank": 9,
       "top": false,
-      "kw": "모두의AI, 답변 신뢰도 논란... 출처가 진",
+      "kw": "삼성SDS가 만든 공무원용 '온AI' 운영⋯'",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1pnUExYb3hQOXNFc3dPNDJBSWdvWG1fbm1GZTRObDVWUGVlaERTeUlQc2RGU0YzbUpnU2c5TDhzUTl0QmJUa0lLdDRFcEpBZklETlJDdmpYOWtGd2lFclR5dHdhUVV1ZUp2UFQ4Y1E2Rm5Yak9yZ0hDVTdFazlnWVA4VQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TUlJMWjdLN0d0MXJ6LVNDQW9QazRfVXlxYWhucEVHM295TlkzRzc0M043R3dMcjhsQ0RxLUVnNy1pRDFaREZBWllsQQ?oc=5"
     },
     {
       "rank": 10,
       "top": false,
-      "kw": "앤스로픽에 밀린 오픈AI, 올트먼 CEO 교체",
+      "kw": "네이버, AI로 매일 글 100만건 …저품질 ",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdExndDlCTEtuSFo5Wi1mMkVmUDJJWHd3QUlVS1pJQ05rWnIyVkVOdlkzTy1Ic2VQTVQxclZudHlWakRpN1IwUVJuQWh2OGRIQUdkX25JQVNlaE1LeTdYaDcwUjM2OUdmTFNKY0laN3lUYzQ2cjVCZTUxLWR2ODhBcWxNVQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByeXlBUEtDbkFkOFpKS3dRXzYwcmdBWnhNZ3lxRVU2cWJsX214cHU5SW4zNUdhVTM3aWNhS1gtbDhMZl9lS1p4OFJQNTlNSm9QeUNWZlpzS3RSSGg0WW5Ea2dGNmjSAXhBVV95cUxNNkpQRWNzdTZYNFlXR2szVzFycW80TFprV1JJQW9zVmdqRXNfUzVXMDNLUjRrVXVtV25hZ1psd0VmeDlVaEZHbVhNeWE2WXNaWG9jdnM5andiY29LWFhPU1JITjUzUUhGc054TmRiN0g0dmtzbTVNSTg?oc=5"
     }
   ]
 }
