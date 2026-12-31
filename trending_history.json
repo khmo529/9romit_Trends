@@ -1,24 +1,16 @@
 {
-  "updated_at": "2026-12-31 21:33",
+  "updated_at": "2027-01-01 05:17",
   "keywords": [
     {
       "rank": 1,
       "top": true,
-      "kw": "수조 들인 구글 AI ‘설계도’... 해커가 ",
-      "delta": "-",
-      "type": "same",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1ZzMm1rbkNpTWE2V0lGaUdvUmI4VDhoM2taZFBabmt6YXluWVowUWlOZzBwUE84QjJ3NVBROFF1SGstQnNKUGVzTGVxNDRyUjlZa1RDWDVDTzBzYnNSZFZDNlRpLUVFbk1BZnhLclgtTnF0WjNLR21VcW9LdjVzMGNnTQ?oc=5"
-    },
-    {
-      "rank": 2,
-      "top": true,
       "kw": "美에 AI칩 자료 제출 거부 땐…韓 GPU 구",
-      "delta": "-",
-      "type": "same",
+      "delta": "▲ 1",
+      "type": "up",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPYUVoSV9TbEEtcllRd19pdWpDVGtfRUYxZ0o2UVFjREE0a1U4ZFZ6bkEyOHkyUWFmOHMzR3BOUXhrcTA1M1RrQXZsY1pJazVuR05QdXBnaTdkdw?oc=5"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "top": true,
       "kw": "저커버그가 영입한 ‘29살 천재’ 메타 AI ",
       "delta": "▲ 1",
@@ -26,59 +18,67 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWUN2UEdUX2tXSFJHZjlfZE94TnBKR3dLVktRTEJpZ2dxNHhMZDVtQnpzcVpzRW5UNGRlWWdpc21SMm9UY0s2cjRJWFlNMzhNamlDSXZNOU5VekVkYXdJNjliUGphaVNRWG91a21Pd1JWbF9TdmMwNHNkQTRDNXpqb09B?oc=5"
     },
     {
+      "rank": 3,
+      "top": true,
+      "kw": "2026년, 개발자들은 AI의 시대를 어떻게 ",
+      "delta": "▲ 1",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GRXotTXBRVEhEZDlfV3Y1T0k0cjd0Yzh3cFpHY1hXMlRTU3RJODQ0ajVoNm1yMUI4MUFPajU3TnduQm9xWGFrcHJaeXZTd1BJUkhpcWdLdno0WHBRZnpuTg?oc=5"
+    },
+    {
       "rank": 4,
       "top": false,
-      "kw": "2026년, 개발자들은 AI의 시대를 어떻게 ",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GRXotTXBRVEhEZDlfV3Y1T0k0cjd0Yzh3cFpHY1hXMlRTU3RJODQ0ajVoNm1yMUI4MUFPajU3TnduQm9xWGFrcHJaeXZTd1BJUkhpcWdLdno0WHBRZnpuTg?oc=5"
+      "kw": "MS AI 수장 \"내년에 통제불능 사고 벌어질",
+      "delta": "▲ 1",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GQWhhdGxTMTlubnh1UjZlaDlIVnd2RnpobTF4OWxUcURpbzlaSjNvWVhnQVNuNC1NRWQ0eEU0Ukt2aGJhMXNZWGxfMjRGMkFUQ2MxTXdLVHliVldiQ0ljYmNGTVVzYkdaLUdQUXJFYjZ5UmltV0HSAXZBVV95cUxOYmNEN1ZtQ1pwMHc0dXF5ZXMxcGNMbXlua2ZBaTlZU1RWWUp2SjNKV015RUJGeGxsWXpwcnhuUk1WNDBOQXIybmd6ZkVHWTUwTzJSMlNRR0ZWbzdFNnZZZWdUT0xQN2tCc2J1QUppeGN3VncyY1BR?oc=5"
     },
     {
       "rank": 5,
       "top": false,
-      "kw": "MS AI 수장 \"내년에 통제불능 사고 벌어질",
-      "delta": "▼ 2",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GQWhhdGxTMTlubnh1UjZlaDlIVnd2RnpobTF4OWxUcURpbzlaSjNvWVhnQVNuNC1NRWQ0eEU0Ukt2aGJhMXNZWGxfMjRGMkFUQ2MxTXdLVHliVldiQ0ljYmNGTVVzYkdaLUdQUXJFYjZ5UmltV0HSAXZBVV95cUxOYmNEN1ZtQ1pwMHc0dXF5ZXMxcGNMbXlua2ZBaTlZU1RWWUp2SjNKV015RUJGeGxsWXpwcnhuUk1WNDBOQXIybmd6ZkVHWTUwTzJSMlNRR0ZWbzdFNnZZZWdUT0xQN2tCc2J1QUppeGN3VncyY1BR?oc=5"
-    },
-    {
-      "rank": 6,
-      "top": false,
       "kw": "“단수 쳐도 안 받더라” 김승준이 로봇에 거는",
-      "delta": "▲ 3",
+      "delta": "▲ 1",
       "type": "up",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmcEhzdzd5enpQT2lvalU5dkY2elUta0FJdmhUVERsY2RmNXRjZ09Vcl9NS01JWXJLSVh2NnkyYzR1M1dCLXpCdG5yWWRQYnBJOFA3YkxFQVFweEl4Q2M1NmVTQXpGUzZ4QzdTZ19TOA?oc=5"
     },
     {
+      "rank": 6,
+      "top": false,
+      "kw": "삼성SDS가 만든 공무원용 '온AI' 운영⋯'",
+      "delta": "▲ 2",
+      "type": "up",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TUlJMWjdLN0d0MXJ6LVNDQW9QazRfVXlxYWhucEVHM295TlkzRzc0M043R3dMcjhsQ0RxLUVnNy1pRDFaREZBWllsQQ?oc=5"
+    },
+    {
       "rank": 7,
       "top": false,
-      "kw": "AI 칩 주문 취소까지… 엔비디아의 시대 막 ",
+      "kw": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OYjZia2FaYndkQndhQTVNMkNlWFVnYnFld0ctSDZCWWQwZkNRdFhPRDFqYmlqYkN2OXA5WE9xRHNPRUhRX1A1bWZtWmpYbHVvZ29SbTdvZlk1R0hQSjBkTURCd2NrUU5iaUhocWR5emfSAXRBVV95cUxQZmVGanNveUdKNUhCUlkwbzNSejNsTDl2Q3JxSndMT1owZkw4LUV6NXZwczY2UG84N1J0QV92ZzZ4cnJ4MWlUY3lna2YtaU1Ja1NORnR2WEh3TXVEM3JBU09PRDlBVTdKTXYzY3o3ZVJ5YU4zbQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04X1ktcGx0X0VRME04ZXk3eEpSc0tsRF9EaVlQLXFIdWFFNzRaUFRWOFp6LWZ3MDZmTW9PMWRKRzh4M25Sd2M2NFhlLWFnUQ?oc=5"
     },
     {
       "rank": 8,
       "top": false,
-      "kw": "삼성SDS가 만든 공무원용 '온AI' 운영⋯'",
+      "kw": "K-탐사 로봇, 블루 오리진 로켓 타고 국내 ",
       "delta": "NEW",
       "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TUlJMWjdLN0d0MXJ6LVNDQW9QazRfVXlxYWhucEVHM295TlkzRzc0M043R3dMcjhsQ0RxLUVnNy1pRDFaREZBWllsQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGFEdUhHSi1WdzVDdEU2ZWVac2xmSlVibGFKREtaVnl2T0QtWHowckFoQWFSVm5yQTFPZmJYVGN4b216bVdLR3NlY2IxU19iUThUN0pTVWpvTzBSYXhtQ04zYVVTamd4WVZON0M5RkN4WVVON2tRNUtMZ3htWFoxMGlaQQ?oc=5"
     },
     {
       "rank": 9,
       "top": false,
       "kw": "中, TV·스마트폰 보조금 빼고 청소로봇 넣는",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xNm1ELXdqUV9pM1l6MkZ3NkVWbDFyZ2tHYXF1TlRQTXd5TE1rNE9tMHg0V1VyNkNJRXVPU1drRWNockxnVDF2ak1uYlc?oc=5"
     },
     {
       "rank": 10,
       "top": false,
       "kw": "\"카톡 나와!\" AI 비서 '피클', 자체 메",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mcDFmWGJaWTJPMXBfQzJGUC0tM0NrTldhNGsxVU43QTlNNWViS1ExemllZTdKWlZmNnRyZzBlLWRYOEd2R3VVLVkzZVFMeUZJeDY3MlU4UU9nNUY1bHJZZGlOY3rSAXhBVV95cUxPTnNybF9FdnhPbzM2TGZJcmZKTVhtdElBN2VQWV9ITU8yclpRdjBUT1k4OENIeU9uSmlLbHYwRDMxRDM1TjhYNGUyTmFWWTlzRDZ0MXBOUkVFOEhFZ3dxY2I0VVpWSi1hcE8xNGhocEF4Nm9SYzl3U0c?oc=5"
     }
   ]
