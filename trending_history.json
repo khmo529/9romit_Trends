@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 01:58",
+  "updated_at": "2027-01-02 07:32",
   "keywords": [
     {
       "rank": 1,
@@ -13,44 +13,36 @@
       "rank": 2,
       "top": true,
       "kw": "AI도 사이버보안도 아니었다…올해 수익률 40",
-      "delta": "▲ 1",
-      "type": "up",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTlg1UWJRX0lid0tuanhEQTlMVThpSmZQdjZ1bDIxeV9KbjU1TGgzdWYxbjJCTXRYNE1hZGZKdnhKVTV5NFJET1JGZW15bmNfZ0c1OS04NG1qbVg1bkRjRV9kSzFBMEtsOGlQSEJWWWg1V3N0NUliZG5BY1U5dFdQWQ?oc=5"
     },
     {
       "rank": 3,
       "top": true,
       "kw": "머스크의 반격…'그록 5' 지능지수(AAII)",
-      "delta": "▲ 2",
-      "type": "up",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2N5TktRLVRpOU1rUm54T3dzWlcya1JJZVJtZ2YzUnJUVkc3R1VLRkNMVUdhWlNLSWI0OV9wWEgzU3FlOThLYlpQdkxKTDFjUXNDUzF5M1UyenU5UEZ2eUNUVnhnaDJwd2tqMEQ5bDdWeVpqRGJneWt2THl1cnMxMA?oc=5"
     },
     {
       "rank": 4,
       "top": false,
-      "kw": "현장 데이터 풍부한 제조강국 …\"韓 피지컬AI",
-      "delta": "NEW",
-      "type": "new",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IVHpIMUpKWkRMT2NEcG1zc1UxNWdSWW1IT1NNMDZtWEFkVVhDUEloQzJCOERxU0NJRldDeS1aU0ZhRkI0WFRHZmxQVGd5dEtfYXlzdUZB?oc=5"
-    },
-    {
-      "rank": 5,
-      "top": false,
       "kw": "‘AI 석학’ 스튜어트 러셀 교수, 대형언어모",
-      "delta": "▲ 2",
+      "delta": "▲ 1",
       "type": "up",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWm93eEtwcWxDa0VlalpOSVMtY2E3SFM4cEtpR0tSQU1BaE9meUdmR1lxWFp1Q0Z6OU80bmg1ekowWHNIbDlFMUZhUkZyQzBUUkxFMHg5RUZvQdIBX0FVX3lxTE9ETm5pVk1QTER3STJNOE1fV1FIdE4xSzZJWm5HUHd6emNxcFpHeUNsR1UxRTZZeDVrbTVWTmdOSDY4TmNVa0sxS18zVTZnN09NZ2ZpVjZaQmRzR0NoRVN3?oc=5"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "top": false,
       "kw": "세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안",
-      "delta": "-",
-      "type": "same",
+      "delta": "▲ 1",
+      "type": "up",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtMVloQXJRN1pNVTQtQmRxQkxnbGV6Q3IydC1XajMxLVN0WjRXZnNwS3kyUElvSkYybU5RYlpjaVVtd0FYREZCVlRfZ2c1Ym5fUmhzUHZnN1lCMzF5UjVFbU00T2hTV1E4a2pURm9fSdIBZkFVX3lxTE9UeE9UU1lOVG40UFBvakdfQUVhRk96R09vV0hlME5ScDEtcGx2Qkl3SXRKVlZaWmc4Ul9Bb01xNjE0YjdjMXpYSE56REVXenJsVG1OZVhYU2F1S2NEWlFmU3JkNVZHZw?oc=5"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "top": false,
       "kw": "“AI와 인류가 공존하려면 AI에 ‘엄마의 마",
       "delta": "▲ 1",
@@ -58,28 +50,36 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaTItLXFwQk5OMHJUclFOQVQwLW1NSUFaTmU1bzBLZ1RHNVZMRERMQ1ZqS0E4bUd1enFDRGJFaHlSOFl2OFZRVFhuMkZvZFJ5VU84dmkybGh1YldSY2t2M3Z3WTFfZHN4dUtJR2trX2NENjBJMlBaeG92QWVzeWVkU3RMaw?oc=5"
     },
     {
+      "rank": 7,
+      "top": false,
+      "kw": "현장 데이터 풍부한 제조강국 …\"韓 피지컬AI",
+      "delta": "▼ 3",
+      "type": "down",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IVHpIMUpKWkRMT2NEcG1zc1UxNWdSWW1IT1NNMDZtWEFkVVhDUEloQzJCOERxU0NJRldDeS1aU0ZhRkI0WFRHZmxQVGd5dEtfYXlzdUZB?oc=5"
+    },
+    {
       "rank": 8,
       "top": false,
       "kw": "“삼전닉스 반토막 날 때 7배 뛰었다”…AI가",
-      "delta": "NEW",
-      "type": "new",
+      "delta": "-",
+      "type": "same",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcV9zd3l1Rm1WVExBY09NeldwVzEtQTNXdHhnWUdwa0k5Z1p3VHkxU2ZkektERVdhTFJsR3g0YzBENktiWnNEV09KOW83dUVOTnY1TVNmY3B0MkE3STdacVZGODdiSE5hSG5hYV8wVk92aTJXM0RVWkJ4UC1uNTg2Mg?oc=5"
     },
     {
       "rank": 9,
       "top": false,
-      "kw": "2026년, 개발자들은 AI의 시대를 어떻게 ",
-      "delta": "▼ 5",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GRXotTXBRVEhEZDlfV3Y1T0k0cjd0Yzh3cFpHY1hXMlRTU3RJODQ0ajVoNm1yMUI4MUFPajU3TnduQm9xWGFrcHJaeXZTd1BJUkhpcWdLdno0WHBRZnpuTg?oc=5"
+      "kw": "로봇 400대로 24시간 설거지 반복 학습…가",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZGVWeDNwZUtkVl96MEp1ZE5CaFZHa2tDY2VQR3JuOGdjMHg5MjItYmhtQWRMN25ydGhqQzlTUXpWSms2ck9ZVTZ2OE5hNkVvTWpYM0lPeEdQb19LODhYcFc0OEV2M0dvOWx0aFNySjZReDE5R3BYakx0MldPRmlYRWxLZw?oc=5"
     },
     {
       "rank": 10,
       "top": false,
-      "kw": "K-탐사 로봇, 블루 오리진 로켓 타고 국내 ",
-      "delta": "▼ 1",
-      "type": "down",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGFEdUhHSi1WdzVDdEU2ZWVac2xmSlVibGFKREtaVnl2T0QtWHowckFoQWFSVm5yQTFPZmJYVGN4b216bVdLR3NlY2IxU19iUThUN0pTVWpvTzBSYXhtQ04zYVVTamd4WVZON0M5RkN4WVVON2tRNUtMZ3htWFoxMGlaQQ?oc=5"
+      "kw": "한물갔던 휴대폰 제왕들 … AI·SW로 '제2",
+      "delta": "NEW",
+      "type": "new",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2amxmS3dyN3RFSkl0enE1dmE4a2tGWGlYT0JNY1dHY1pZVUZkVDFieUJMT3pwY0ZZcTRqQnhsVnhFYnQ2WnhsYWRTMGdueDctM2c?oc=5"
     }
   ]
 }
